@@ -1,0 +1,24 @@
+{
+  "name": "metal-puzzle-viewer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && node build.mjs",
+    "test": "tsc --noEmit && node --experimental-strip-types --test test/*.test.ts",
+    "preview": "python3 -m http.server 3000 --directory ../studio --bind 0.0.0.0"
+  },
+  "dependencies": {
+    "chess.js": "1.4.0",
+    "lucide-react": "0.546.0",
+    "pretendard": "1.3.9",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.2",
+    "@types/react-dom": "19.2.2",
+    "esbuild": "0.27.3",
+    "typescript": "5.9.3"
+  }
+}

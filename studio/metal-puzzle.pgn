@@ -1,0 +1,454 @@
+[Event "Metal Puzzle · 안티 님조 인디언의 갈림길"]
+[Site "https://lichess.org/0Cd5gcLQ"]
+[Date "2026.12.22"]
+[Round "1"]
+[White "White"]
+[Black "Black"]
+[Result "*"]
+[ECO "E10"]
+[Opening "Indian Defense: Anti-Nimzo-Indian"]
+[MPId "p-0Cd5gcLQ"]
+[StartPly "50"]
+[Annotator "Metal Puzzle / Stockfish 19"]
+
+1. d4 Nf6 2. c4 e6 3. Nf3 Be7 4. Nbd2 d5 5. e3 O-O 6. Bd3 c5 7. O-O cxd4 8. exd4 Nc6 9. b3 dxc4
+10. Nxc4 b6 11. Bb2 Nb4 12. Bb1 Nbd5 13. Nfe5 Bb7 14. Qf3 Rc8 15. Qh3 b5 16. Ne3 Nf4 17. Qh4
+N6h5 18. Qg4 f5 19. Nxf5 exf5 20. Bxf5 Rxf5 21. Qxf5 Bxg2 22. Rfe1 Bh4 23. Qf7+ Kh8 24. Qxh5
+Rc2 25. Nf7+ Kg8 { 문제 시작 · 백 차례. 예시 수순에서 백은 룩·나이트를 내준 뒤 28. Qxe8+ 수로 상대 퀸을 잡습니다. } 26. Re8+ $1
+{ Qxe8로 상대 퀸을 e8에 끌어들입니다. 그다음 Nh6+ 수를 먼저 두고 Qxe8+로 잡습니다. } ( 26. Nh6+
+{ 순서를 바꿔 Nh6+부터 두면 gxh6 뒤에 Re8+ 수를 두어도 상대에게 Kg7 수가 있습니다. } 26... gxh6 27. Re8+ Kg7 28. Qg4+ Qg5
+29. Qd7+ ) 26... Qxe8 { 풀이에서 선택한 방어 } 27. Nh6+ $1
+{ f7 칸을 비워 h5에서 e8까지 길을 엽니다. gxh6 뒤에 Qxe8+ 수가 가능한 이유입니다. 깊이 30 수순에서 갈라진 수. 이 수를 둔 쪽 기준 재검사 깊이 35, +9.65. }
+( 27. Qxh4
+{ Qxh4 수에 대한 대응은 Ne2+입니다. 체크를 걸어 상대의 응수를 한 수로 제한합니다. 깊이 9 수순에서 갈라진 수. 이 수를 둔 쪽 기준 재검사 깊이 33, M-15. }
+27... Ne2+ 28. Kxg2 Qc6+ 29. d5 Qxd5+ 30. f3 Nd4+ ) 27... gxh6 { 풀이에서 선택한 방어 } ( 27... Kf8
+{ 다른 방어 } 28. Ba3+ b4 29. Bxb4+ Rc5 30. Qxc5+ ) ( 27... Kh8 { 다른 방어 } 28. Qxe8# ) 28. Qxe8+ $1
+{ e8에서 퀸을 잡으며 체크를 겁니다. Kg7 뒤에는 Qe5+ 수가 이어집니다. } ( 28. Qxh4
+{ Qxh4 수에 대한 대응은 Qe4입니다. e4의 퀸이 중앙 d4·d5·e5 칸을 지킵니다. } 28... Qe4 29. Qd8+ Kf7 30. Qd7+ Kg6 31.
+Qd6+ ) 28... Kg7 { 이후의 예시 수순 · 채점 범위 밖 } 29. Qe5+ Kg6 30. Qxf4 Bxf2+ 31. Qxf2 Rxf2 32. Kxf2 *
+
+[Event "Metal Puzzle · 시실리안의 승부처"]
+[Site "https://lichess.org/smcs6ct4"]
+[Date "2026.12.22"]
+[Round "2"]
+[White "White"]
+[Black "Black"]
+[Result "*"]
+[ECO "B50"]
+[Opening "Sicilian Defense: Modern Variations"]
+[MPId "p-smcs6ct4"]
+[StartPly "53"]
+[Annotator "Metal Puzzle / Stockfish 19"]
+
+1. e4 c5 2. Nf3 d6 3. Bc4 Nc6 4. Ng5 Ne5 5. Bb5+ Bd7 6. Bxd7+ Qxd7 7. O-O Nf6 8. d4 cxd4 9.
+Qxd4 Qg4 10. Qa4+ Nfd7 11. Nc3 Nf3+ 12. Nxf3 f5 13. exf5 Qxf5 14. Nd4 Qh5 15. Ne6 Rc8 16. Qxa7
+Qg6 17. Nxf8 Nxf8 18. Qxb7 Kd8 19. Nd5 Nd7 20. a4 Qxc2 21. Re1 Rf8 22. Be3 Qf5 23. Rac1 Ra8
+{ 창작 분기 시작 } ( 23... Rb8 { 원 대국의 수 } ) 24. Nxe7 Kxe7 25. Bg5+ Kf7 26. Re7+ Kg6 27. Qxd7
+{ 문제 시작 · 흑 차례. 예시 수순에서 흑은 퀸을 내준 뒤 29... Rxf1# 수로 상대 룩을 잡습니다. } ( 27. Be3 { 문제 직전 수를 제외한 변화 }
+27... Rad8 28. h3 h5 29. Rd1 Kf6 30. Re4 Kg6 ) 27... Qxf2+ $1
+{ f2에서 폰을 잡으며 체크를 겁니다. Kh1 뒤에는 Qf1+ 수가 이어집니다. } ( 27... Kxg5
+{ Kxg5 수에 대한 대응은 Rxg7+입니다. g7에서 폰을 잡으며 체크를 겁니다. } 28. Rxg7+ Kh6 29. Qxf5 Rxf5 30. Rg4 Rd5 ) 28.
+Kh1 { 풀이에서 선택한 방어 } 28... Qf1+ $1
+{ f2 칸을 비워 f8에서 f1까지 길을 엽니다. Rxf1 뒤에 Rxf1# 수가 가능한 이유입니다. 깊이 30 수순에서 갈라진 수. 이 수를 둔 쪽 기준 재검사 깊이 24, M2. }
+( 28... Rf7 { Rf7 수에 대한 대응은 Qe6+입니다. 체크와 동시에 f7의 룩을 공격합니다. } 29. Qe6+ Rf6 30. Bxf6 Qxf6 31.
+Qg4+ Kh6 ) ( 28... Qxb2 { 깊이 9 수순에서 갈라진 수. 이 수를 둔 쪽 기준 재검사 깊이 24, M-8. } 29. Qxd6+ Rf6 30. Qd3+
+Rf5 31. Rc6+ Kxg5 32. Qe3+ ) 29. Rxf1 { 풀이에서 선택한 방어 } 29... Rxf1# $1 { f1의 룩이 체크메이트를 완성합니다. } (
+29... Rf7 { Rf7 수에 대한 대응은 Rfxf7입니다. f1의 룩으로 f7의 룩을 잡습니다. } 30. Rfxf7 Kh5 31. Rxg7 Rxa4 32. Qh3+
+Rh4 ) *
+
+[Event "Metal Puzzle · 잉글리시 디펜스의 한 수"]
+[Site "https://lichess.org/SA1K2pZD"]
+[Date "2026.12.22"]
+[Round "3"]
+[White "White"]
+[Black "Black"]
+[Result "*"]
+[ECO "A40"]
+[Opening "English Defense"]
+[MPId "p-SA1K2pZD"]
+[StartPly "66"]
+[Annotator "Metal Puzzle / Stockfish 19"]
+
+1. d4 b6 2. e4 Bb7 3. Nc3 Nf6 4. e5 Nd5 5. Nf3 d6 6. Bd3 dxe5 7. Nxe5 Nxc3 8. bxc3 Bxg2 9. Rg1
+Bb7 10. Qg4 Nc6 11. Nxf7 Kxf7 12. Qh5+ Kg8 13. c4 Qxd4 14. Rb1 Ne5 15. Qf5 c5 16. Qe6+ Nf7 17.
+Bb2 Qd6 18. Qg4 Ne5 19. Bxe5 Qxe5+ 20. Kd2 Rd8 21. Rbe1 Qf6 22. f4 g6 23. f5 Bg7 24. Re6 Qc3+
+25. Ke2 Bc8 26. Rxe7 Kf8 27. Re3 Bd4 28. Re4 Bxf5 29. Rf1 Bf6 30. Qf4 Bxe4 31. Bxe4 Kg7 32. h4
+Rhf8 33. h5 Bd4 { 문제 시작 · 백 차례. 마지막 38. Rxf8# 뒤에는 h6의 폰이 g7 칸을 지켜 킹이 탈출할 수 없습니다. } ( 33...
+Qxc4+ { 문제 직전 수를 제외한 변화 } 34. Bd3 Rfe8+ 35. Kf3 Rxd3+ 36. cxd3 Qd5+ 37. Qe4 ) 34. h6+ $1
+{ 폰을 h6까지 옮겨 체크를 겁니다. Kg8 뒤에는 Bd5+ 수가 이어집니다. } ( 34. Qc7+
+{ Qc7+ 수에 대한 대응은 Kh6입니다. 킹이 h6로 피하면서 체크를 벗어납니다. } 34... Kh6 35. Rf7 Qe3+ 36. Kf1 Rxf7+ 37. Qxf7
+) 34... Kg8 { 풀이에서 선택한 방어 } ( 34... Kh8 { 다른 방어 } 35. Qxf8+ Rxf8 36. Rxf8# ) 35. Bd5+ $1
+{ 비숍을 d5까지 옮겨 체크를 겁니다. Rf7 뒤에는 Qxf7+ 수가 이어집니다. 깊이 30 수순에서 갈라진 수. 이 수를 둔 쪽 기준 재검사 깊이 24, M4. } (
+35. Qxf8+ { Qxf8+ 수에 대한 대응은 Rxf8입니다. 체크를 건 f8의 퀸을 제거합니다. } 35... Rxf8 36. Bd5+ Rf7 37. Rxf7
+Qxc2+ 38. Ke1 ) ( 35. Qg5 { 깊이 8 수순에서 갈라진 수. 이 수를 둔 쪽 기준 재검사 깊이 24, M-7. } 35... Qxc4+ 36. Bd3
+Rde8+ 37. Qe7 Rxe7+ 38. Kd1 Rxf1+ ) 35... Rf7 { 풀이에서 선택한 방어 } ( 35... Rxd5 { 다른 방어 } 36. Qxf8#
+) ( 35... Kh8 { 다른 방어 } 36. Qxf8+ Rxf8 37. Rxf8# ) 36. Qxf7+ $1
+{ f7에서 룩을 잡으며 체크를 겁니다. Kh8 뒤에는 Qf8+ 수가 이어집니다. } ( 36. Bxf7+
+{ Bxf7+ 수에 대한 대응은 Kh8입니다. 킹이 h8로 피하면서 체크를 벗어납니다. } 36... Kh8 37. Bd5 Qxc2+ 38. Kf3 Qd3+ 39. Kg4
+) 36... Kh8 { 이후의 예시 수순 · 채점 범위 밖 } 37. Qf8+ Rxf8 38. Rxf8# *
+
+[Event "Metal Puzzle · 시실리안의 공방"]
+[Site "https://lichess.org/NXDsDTEL"]
+[Date "2026.12.22"]
+[Round "4"]
+[White "White"]
+[Black "Black"]
+[Result "*"]
+[ECO "B23"]
+[Opening "Sicilian Defense: Grand Prix Attack"]
+[MPId "p-NXDsDTEL"]
+[StartPly "55"]
+[Annotator "Metal Puzzle / Stockfish 19"]
+
+1. e4 c5 2. Nc3 Nc6 3. f4 d6 4. Bb5 Nf6 5. Nf3 g6 6. O-O Bg7 7. Bxc6+ bxc6 8. d3 O-O 9. Qe1 d5
+10. e5 Ng4 11. Qh4 f5 12. Ng5 h6 13. Nf3 d4 14. Ne2 c4 15. Nexd4 cxd3 16. cxd3 c5 17. Nb3 Qxd3
+18. Nxc5 Qc2 19. Nb3 Ba6 20. Nbd4 Qd3 21. Re1 Rab8 22. h3 h5 23. Ne6 Rfc8 24. hxg4 fxg4 25.
+Nxg7 gxf3 26. Qxe7 Rc2 27. Ne6 f2+ 28. Kh2
+{ 문제 시작 · 흑 차례. 예시 수순에서 흑은 퀸을 내준 뒤 29... fxe1=Q+ 수로 상대 룩을 잡습니다. } ( 28. Kh1 { 문제 직전 수를 제외한 변화 }
+28... fxe1=Q+ 29. Kh2 Qdg3# ) 28... Qg3+ $1
+{ 상대 킹이 Kxg3로 퀸을 잡으면 g3까지 나옵니다. 이때 fxe1=Q+ 수로 다시 체크를 겁니다. } ( 28... f1=N+
+{ f1=N+ 수에 대한 대응은 Kh1입니다. 킹이 h1로 피하면서 체크를 벗어납니다. } 29. Kh1 Ng3+ 30. Kh2 Nf5 31. Qg5 Kh7 ) 29.
+Kxg3 { 풀이에서 선택한 방어 } ( 29. Kh1 { 다른 방어 } 29... fxe1=Q# ) 29... fxe1=Q+ $1
+{ f2 칸을 비워 c2에서 g2까지 길을 엽니다. Kh2 뒤에 Rxg2+ 수가 가능한 이유입니다. } ( 29... Rc7
+{ Rc7 수에 대한 대응은 Kxf2입니다. g3의 킹으로 f2의 폰을 잡습니다. } 30. Kxf2 Rxe7 31. Nc5 Bc4 32. e6 Rb6 ) 30. Kh2
+{ 풀이에서 선택한 방어 } ( 30. Kf3 { 다른 방어 } 30... Qe2+ 31. Kg3 Qxg2+ 32. Kh4 Qg4# ) ( 30. Kh3 { 다른 방어 }
+30... Qh1+ 31. Kg3 Qxg2+ 32. Kh4 Qg4# ) 30... Rxg2+ $1
+{ g2에서 폰을 잡으며 체크를 겁니다. 상대가 Kxg2로 받아도 Bf1+ 수가 남습니다. 깊이 30 수순에서 갈라진 수. 이 수를 둔 쪽 기준 재검사 깊이 24, M7. }
+( 30... Rc7
+{ Rc7 수에 대한 대응은 Nxc7입니다. c7의 나이트가 a6의 비숍을 공격합니다. 깊이 9 수순에서 갈라진 수. 이 수를 둔 쪽 기준 재검사 깊이 30, -8.45. }
+31. Nxc7 h4 32. Qe6+ Kh8 33. Qxg6 Qg3+ 34. Qxg3 ) 31. Kxg2 { 이후의 예시 수순 · 채점 범위 밖 } ( 31. Kh3
+{ 다른 방어 } 31... Qh1# ) 31... Bf1+ 32. Kg1 Be2+ ( 32... Bc4+ 33. Kg2 Bd5+ 34. Kh3 ) 33. Kg2 Qf1+
+34. Kg3 Qf3+ *
+
+[Event "Metal Puzzle · 런던 시스템의 갈림길"]
+[Site "https://lichess.org/hQYSkG6j"]
+[Date "2026.12.22"]
+[Round "5"]
+[White "White"]
+[Black "Black"]
+[Result "*"]
+[ECO "A46"]
+[Opening "Indian Defense: London System"]
+[MPId "p-hQYSkG6j"]
+[StartPly "77"]
+[Annotator "Metal Puzzle / Stockfish 19"]
+
+1. d4 Nf6 2. Bf4 e6 3. Nf3 c5 4. e3 cxd4 5. Nxd4 Nc6 6. Nxc6 bxc6 7. c3 Bb7 8. Bd6 Bxd6 9. Qxd6
+Ne4 10. Qe5 Nf6 11. Qd6 Qb6 12. b3 Ne4 13. Qe5 Nf6 14. Be2 O-O 15. O-O c5 16. Nd2 d5 17. Nf3
+Ng4 18. Qf4 Nh6 19. c4 Rad8 20. Bd3 dxc4 21. Bxc4 Bxf3 22. Qxf3 Nf5 23. Rad1 Qc7 24. Bd3 Nh4
+25. Qh3 Ng6 26. f4 f5 27. Bc4 Rf6 28. Rc1 Qa5 29. a4 Rdf8 30. Rcd1 Ne7 31. Rd6 Rh6 32. Qg3 Rff6
+33. Rfd1 Rfg6 34. Qf2 Qc3 35. Rd8+ Kf7 36. Ra8 Rh3 37. Rd7 { 창작 분기 시작 } ( 37. Rdd8 { 원 대국의 수 }
+) 37... Qc1+ 38. Qf1 Qxe3+ 39. Qf2
+{ 문제 시작 · 흑 차례. 예시 수순에서 흑은 룩·룩을 내준 뒤 41... Qxf2+ 수로 상대 퀸을 잡습니다. } ( 39. Kh1 { 문제 직전 수를 제외한 변화 }
+39... Rxh2+ 40. Kxh2 Rh6# ) 39... Rxg2+ $1
+{ 상대 킹이 Kxg2로 룩을 잡으면 g2까지 나옵니다. 이때 Rxh2+ 수로 다시 체크를 겁니다. } ( 39... Qc1+
+{ Qc1+ 수에 대한 대응은 Bf1입니다. f1에서 체크를 차단합니다. } 40. Bf1 Rxb3 41. Raxa7 Kg8 42. Rxe7 h6 ) 40. Kxg2
+{ 풀이에서 선택한 방어 } ( 40. Kf1 { 다른 방어 } 40... Qxf2# ) ( 40. Kh1 { 다른 방어 } 40... Rhxh2# ) 40...
+Rxh2+ $1
+{ Kxh2로 킹이 g2 칸을 떠나면 f2 칸의 수비가 약해집니다. 이제 Qxf2+ 수를 두어도 그 기물로 되잡을 수 없습니다. 깊이 30 수순에서 갈라진 수. 이 수를 둔 쪽 기준 재검사 깊이 35, +9.58. }
+( 40... g5 { g5 수에 대한 대응은 Qxe3입니다. e3의 퀸이 h3의 룩을 공격합니다. } 41. Qxe3 Rxe3 42. Raxa7 Kg6 43. Rxe7
+Kf6 ) ( 40... Qe4+ { 깊이 8 수순에서 갈라진 수. 이 수를 둔 쪽 기준 재검사 깊이 36, M-18. } 41. Kxh3 Qxa8 42. Qe2 Kf8
+43. Rxe7 Qe4 44. Qxe4 ) 41. Kxh2 { 풀이에서 선택한 방어 } ( 41. Kf1 { 다른 방어 } 41... Qxf2# ) ( 41. Kg1
+{ 다른 방어 } 41... Qxf2# ) 41... Qxf2+ $1 { f2에서 퀸을 잡으며 체크를 겁니다. Kh1 뒤에는 Qf3+ 수가 이어집니다. } ( 41...
+Qd4 { Qd4 수에 대한 대응은 Rxd4입니다. d7의 룩으로 d4의 퀸을 잡습니다. } 42. Rxd4 g5 43. Qe1 Kg6 44. Qxe6+ Kh5 ) 42.
+Kh1 { 이후의 예시 수순 · 채점 범위 밖 } ( 42. Kh3 { 다른 방어 } 42... Qf3+ 43. Kh2 Qxa8 44. Kg1 Qb8 ) 42...
+Qf3+ 43. Kg1 Qxa8 44. a5 a6 45. Rd6 Nd5 *
+
+[Event "Metal Puzzle · 세미 슬라브의 승부처"]
+[Site "https://lichess.org/f813aDA7"]
+[Date "2026.12.22"]
+[Round "6"]
+[White "White"]
+[Black "Black"]
+[Result "*"]
+[ECO "D43"]
+[Opening "Semi-Slav Defense"]
+[MPId "p-f813aDA7"]
+[StartPly "63"]
+[Annotator "Metal Puzzle / Stockfish 19"]
+
+1. Nf3 c6 2. c4 d5 3. d4 Nf6 4. Nc3 e6 5. Bf4 dxc4 6. e4 b5 7. Qc2 Bb4 8. a3 Bxc3+ 9. bxc3 a6
+10. g4 Bb7 11. g5 Nh5 12. Be3 Nd7 13. Be2 g6 14. h4 O-O 15. Nd2 c5 16. Bxh5 gxh5 17. Qd1 cxd4
+18. Bxd4 Qc7 19. Qxh5 Ne5 20. O-O Nd3 21. Qg4 e5 22. Be3 Bc8 23. Qg3 Qd7 24. a4 Bb7 25. Nf3 Qe6
+26. Rfb1 Bxe4 27. axb5 axb5 28. Rxa8 Rxa8 29. Rxb5 Ra1+ 30. Kh2 Ne1 31. Ng1 Qf5 32. Qxe5
+{ 문제 시작 · 흑 차례. 마지막 35... Qg2# 뒤에는 e4의 비숍이 g2 칸을 지켜 킹이 탈출할 수 없습니다. } ( 32. Rxe5
+{ 문제 직전 수를 제외한 변화 } 32... Nf3+ 33. Nxf3 Bxf3 34. Re8+ Kg7 35. Qe5+ Qxe5+ ) 32... Nf3+ $1
+{ 체크와 동시에 e5의 퀸을 공격합니다. 상대가 Nxf3로 받아도 Rh1+ 수가 남습니다. } ( 32... Qxe5+
+{ Qxe5+ 수에 대한 대응은 Rxe5입니다. 체크를 건 e5의 퀸을 제거합니다. } 33. Rxe5 Bc6 34. Rc5 Bd7 35. Rc7 Bg4 ) 33.
+Nxf3 { 풀이에서 선택한 방어 } ( 33. Kg2 { 다른 방어 } 33... Rxg1# ) ( 33. Kg3 { 다른 방어 } 33... Rxg1# ) ( 33.
+Kh1 { 다른 방어 } 33... Rxg1# ) 33... Rh1+ $1
+{ 상대 킹이 Kxh1로 룩을 잡으면 h1까지 나옵니다. 이때 Qxf3+ 수로 다시 체크를 겁니다. 깊이 30 수순에서 갈라진 수. 이 수를 둔 쪽 기준 재검사 깊이 24, M3. }
+( 33... Qxe5+
+{ Qxe5+ 수에 대한 대응은 Nxe5입니다. 체크를 건 e5의 퀸을 제거합니다. 깊이 9 수순에서 갈라진 수. 이 수를 둔 쪽 기준 재검사 깊이 25, -8.62. }
+34. Nxe5 Rb1 35. Ra5 Bb7 36. f3 h5 37. Bd4 ) 34. Kxh1 { 풀이에서 선택한 방어 } ( 34. Kg2 { 다른 방어 } 34...
+Qxf3# ) ( 34. Kg3 { 다른 방어 } 34... Qxf3# ) 34... Qxf3+ $1
+{ f3에서 나이트를 잡으며 체크를 겁니다. Kh2 뒤에는 Qg2# 수가 이어집니다. } ( 34... Qxe5
+{ Qxe5 수에 대한 대응은 Rxe5입니다. e5의 룩이 e4의 비숍을 공격합니다. } 35. Rxe5 Bxf3+ 36. Kh2 Kf8 37. Kg3 Bb7 ) 35.
+Kh2 { 이후의 예시 수순 · 채점 범위 밖 } ( 35. Kg1 { 다른 방어 } 35... Qh1# ( 35... Qg2# ) ) 35... Qg2# *
+
+[Event "Metal Puzzle · 호르비츠의 한 수"]
+[Site "https://lichess.org/l9SWgeP5"]
+[Date "2026.12.22"]
+[Round "7"]
+[White "White"]
+[Black "Black"]
+[Result "*"]
+[ECO "A40"]
+[Opening "Horwitz Defense"]
+[MPId "p-l9SWgeP5"]
+[StartPly "60"]
+[Annotator "Metal Puzzle / Stockfish 19"]
+
+1. d4 e6 2. Bf4 d5 3. e3 c5 4. c3 Bd6 5. a3 Bxf4 6. exf4 Qb6 7. b4 cxd4 8. cxd4 Nc6 9. Nf3 a5
+10. b5 Na7 11. a4 Nf6 12. Nc3 O-O 13. Bd3 Bd7 14. Ne5 Be8 15. O-O Nd7 16. Qh5 h6 17. Qd1 Nxe5
+18. fxe5 Nc8 19. Bb1 Ne7 20. Qd3 Ng6 21. f4 Qd8 22. Bc2 f5 23. exf6 Qxf6 24. Rae1 Bf7 25. Qg3
+Rac8 26. f5 Qxd4+ 27. Re3 exf5 28. Bxf5 Rc7 29. Bxg6 Bxg6 30. Rxf8+ Kxf8
+{ 문제 시작 · 백 차례. 예시 수순에서 백은 룩을 내준 뒤 33. Qxd4 수로 상대 퀸을 잡습니다. } ( 30... Kh7 { 문제 직전 수를 제외한 변화 }
+31. Ne2 Qc5 32. Qe5 Rd7 33. Rf4 b6 34. h4 ) 31. Qf2+ $1
+{ 퀸을 f2까지 옮겨 체크를 겁니다. Kg8 뒤에는 Re8+ 수가 이어집니다. } ( 31. Qd6+
+{ Qd6+ 수에 대한 대응은 Kg8입니다. 킹이 g8로 피하면서 체크를 벗어납니다. } 31... Kg8 32. Qxd5+ Qxd5 33. Nxd5 Rc2 34.
+Ne7+ ) 31... Kg8 { 풀이에서 선택한 방어 깊이 8 수순에서 갈라진 수. 이 수를 둔 쪽 기준 재검사 깊이 31, -8.23. } ( 31... Rf7
+{ 다른 방어 } 32. Re8+ Kxe8 33. Qxd4 Rd7 34. Nxd5 ) ( 31... Qf4 { 다른 방어 } 32. Qxf4+ Kg8 33. Qxc7 h5
+34. Nxd5 ) ( 31... Qf6 { 다른 방어 깊이 30 수순에서 갈라진 수. 이 수를 둔 쪽 기준 재검사 깊이 32, -8.17. } 32. Rf3 Qf7
+33. Rxf7+ Bxf7 34. Qg3 Rd7 35. Qb8+ ) ( 31... Bf5 { 다른 방어 } 32. Re8+ Kxe8 33. Qxd4 Bh7 34. Qxd5
+) ( 31... Bf7 { 다른 방어 } 32. Re8+ Kxe8 33. Qxd4 Kf8 34. Nxd5 ) 32. Re8+ $1
+{ e3 칸을 비워 f2에서 d4까지 길을 엽니다. Bxe8 뒤에 Qxd4 수가 가능한 이유입니다. } ( 32. Rf3
+{ Rf3 수에 대한 대응은 Qb4입니다. b4의 퀸이 c3의 나이트를 공격합니다. } 32... Qb4 33. Qg3 Qc5+ 34. Qf2 d4 35. Nd1 )
+32... Bxe8 { 풀이에서 선택한 방어 } ( 32... Kh7 { 다른 방어 } 33. Qxd4 Bxe8 34. Nxd5 Rc1+ 35. Kf2 ) 33. Qxd4
+$1 { f2의 퀸으로 d4의 퀸을 잡습니다. Rc4 뒤에는 Qxd5+ 수가 이어집니다. } ( 33. Ne2
+{ Ne2 수에 대한 대응은 Qe5입니다. e5의 퀸이 e2의 나이트를 공격합니다. } 33... Qe5 34. h3 Rf7 35. Qe1 Qe3+ 36. Kh2 )
+33... Rc4 { 이후의 예시 수순 · 채점 범위 밖 } ( 33... b6 { 다른 방어 } 34. Qe5 Bxb5 35. axb5 Rf7 36. Nxd5 ) (
+33... Rxc3 { 다른 방어 } 34. Qxc3 Kh7 35. Qc2+ Bg6 36. Qc7 ) ( 33... Rc5 { 다른 방어 } 34. Qxc5 d4 35.
+Qxd4 Kf7 36. Qa7 ) ( 33... Rc6 { 다른 방어 } 34. Qxd5+ Kh7 35. bxc6 Bxc6 36. Qxa5 ) ( 33... Rc8
+{ 다른 방어 } 34. Nxd5 Rc1+ 35. Kf2 Rc2+ 36. Kg3 ) ( 33... Rd7 { 다른 방어 } 34. Nxd5 h5 35. h4 Kh8 36.
+Qc5 ) ( 33... Re7 { 다른 방어 } 34. Qxd5+ Kh7 35. Qd8 Re3 36. Qxa5 ) ( 33... Rf7 { 다른 방어 } 34. Qxd5
+Kf8 35. Qd6+ Kg8 36. Qd8 ) ( 33... Bxb5 { 다른 방어 } 34. Qxd5+ Kh7 35. Nxb5 Rc1+ 36. Kf2 ) ( 33...
+Bc6 { 다른 방어 } 34. bxc6 bxc6 35. Qc5 Rf7 36. Qxc6 ) ( 33... Bd7 { 다른 방어 } 34. Qxd5+ Kh7 35. Qd3+
+Kh8 36. Ne2 ) ( 33... Bf7 { 다른 방어 } 34. Nxd5 Rc1+ 35. Kf2 Kh7 36. Ne3 ) ( 33... Bg6 { 다른 방어 }
+34. Qxd5+ Kh7 35. Qe5 Rc4 36. b6 ) ( 33... Bh5 { 다른 방어 } 34. Qxd5+ Kh7 35. Qxh5 Rxc3 36. Qf5+ )
+( 33... g5 { 다른 방어 } 34. Qe5 Bxb5 35. Qxd5+ Kh7 36. Qf5+ ) ( 33... g6 { 다른 방어 } 34. Qe5 Bxb5
+35. axb5 Rf7 36. Nxd5 ) ( 33... Kf7 { 다른 방어 } 34. Qf4+ Ke6 35. Qxc7 d4 36. Qc4+ ) ( 33... Kf8
+{ 다른 방어 } 34. Qf4+ Rf7 35. Qd6+ Kg8 36. Qxd5 ) ( 33... Kh7 { 다른 방어 } 34. Qe5 Rc5 35. Qxe8 Rxc3
+36. h3 ) ( 33... Kh8 { 다른 방어 } 34. Qe5 Rc8 35. Nxd5 Bf7 36. Ne7 ) ( 33... h5 { 다른 방어 } 34. Qe5
+Bxb5 35. Qxc7 Bc6 36. Nxd5 ) 34. Qxd5+ Bf7 35. Qd3 b6 36. h3 Be6 37. Kh2 *
+
+[Event "Metal Puzzle · 킹스 인디언의 공방"]
+[Site "https://lichess.org/jcZ6Yea6"]
+[Date "2026.12.22"]
+[Round "8"]
+[White "White"]
+[Black "Black"]
+[Result "*"]
+[ECO "E98"]
+[Opening "King's Indian Defense: Orthodox Variation, Classical System"]
+[MPId "p-jcZ6Yea6"]
+[StartPly "67"]
+[Annotator "Metal Puzzle / Stockfish 19"]
+
+1. Nf3 Nf6 2. c4 g6 3. d4 Bg7 4. Nc3 O-O 5. e4 d6 6. Be2 e5 7. O-O Nc6 8. d5 Ne7 9. Ne1 Ne8 10.
+Nd3 f5 11. f3 f4 12. b4 g5 13. c5 Ng6 14. a4 Rf7 15. b5 Bf8 16. Ba3 h5 17. a5 Rg7 18. Bb4 Nf6
+19. b6 axb6 20. axb6 Rxa1 21. Qxa1 cxb6 22. cxd6 Bxd6 23. Nb5 Bb8 24. d6 g4 25. fxg4 Nxg4 26.
+h3 Ne3 27. Rc1 Nh4 28. g4 hxg4 29. hxg4 Nxg4 30. Qa2+ Kh8 31. Kf1 Ne3+ 32. Ke1 Qg5 33. Rxc8+
+Kh7 34. Qe6 { 문제 시작 · 흑 차례. 마지막 40... Qxc2# 뒤에는 g2의 룩이 c2 칸을 지켜 킹이 탈출할 수 없습니다. } ( 34. Kd2
+{ 문제 직전 수를 제외한 변화 } 34... f3 35. Kc1 Qg1+ 36. Be1 f2 37. Nxf2 Qxe1+ ) 34... Nf3+ $1
+{ 나이트를 f3까지 옮겨 체크를 겁니다. 상대가 Bxf3로 받아도 Qg1+ 수가 남습니다. } ( 34... Qg2
+{ Qg2 수에 대한 대응은 Nf2입니다. f2의 나이트가 중앙 e4 칸을 지킵니다. } 35. Nf2 Bxd6 36. Bxd6 Qg1+ 37. Kd2 Qxf2 ) 35.
+Bxf3 { 풀이에서 선택한 방어 } ( 35. Kf2 { 다른 방어 } 35... Qg2# ) 35... Qg1+ $1
+{ g5 칸을 비워 g7에서 g2까지 길을 엽니다. Kd2 뒤에 Rg2+ 수가 가능한 이유입니다. } ( 35... Bxd6
+{ Bxd6 수에 대한 대응은 Qh3+입니다. 퀸을 h3까지 옮겨 체크를 겁니다. } 36. Qh3+ Kg6 37. Bxd6 Qg3+ 38. Qxg3+ fxg3 ) 36.
+Kd2 { 풀이에서 선택한 방어 } ( 36. Ke2 { 다른 방어 } 36... Qd1+ 37. Kf2 Qf1# ) 36... Rg2+ $1
+{ 룩을 g2까지 옮겨 체크를 겁니다. Kc3 뒤에는 Qa1+ 수가 이어집니다. 깊이 30 수순에서 갈라진 수. 이 수를 둔 쪽 기준 재검사 깊이 24, M5. } (
+36... Qg3 { Qg3 수에 대한 대응은 Ne1입니다. d3의 나이트를 e1에 배치합니다. } 37. Ne1 Nc4+ 38. Kd1 Ne3+ 39. Kc1 Qg6 )
+( 36... Qh2+ { 깊이 9 수순에서 갈라진 수. 이 수를 둔 쪽 기준 재검사 깊이 28, -14.33. } 37. Kc1 Rc7+ 38. Rxc7+ Bxc7
+39. Qf7+ Kh8 40. Qxc7 ) 37. Kc3 { 풀이에서 선택한 방어 } ( 37. Nf2 { 다른 방어 } 37... Rxf2+ 38. Kc3 ( 38.
+Kd3 Qb1+ 39. Kc3 ( 39. Rc2 Qxc2# ) 39... Qc2# ) ( 38. Be2 Qd1+ 39. Kc3 Qc2# ) 38... Qa1+ 39.
+Kb3 ( 39. Kd3 Qb1+ 40. Kc3 ( 40. Rc2 Qxc2# ) 40... Qc2# ) 39... Qa2+ 40. Kc3 Qc2# ) ( 37. Be2
+{ 다른 방어 } 37... Qd1+ 38. Kc3 Qc2# ) ( 37. Bxg2 { 다른 방어 } 37... Qd1+ 38. Kc3 Qc2# ) 37... Qa1+
+$1 { 퀸을 a1까지 옮겨 체크를 겁니다. Nb2 뒤에는 Qxb2+ 수가 이어집니다. } ( 37... Rc2+
+{ Rc2+ 수에 대한 대응은 Kb3입니다. 킹이 b3로 피하면서 체크를 벗어납니다. } 38. Kb3 Qb1+ 39. Ka4 Qa2+ 40. Qxa2 Rxa2+ )
+38. Nb2 { 이후의 예시 수순 · 채점 범위 밖 } ( 38. Kb3 { 다른 방어 } 38... Qa2+ 39. Kc3 Rc2# ) 38... Qxb2+ 39.
+Kd3 Qb1+ 40. Rc2 ( 40. Kc3 Qc2# ) 40... Qxc2# *
+
+[Event "Metal Puzzle · 시실리안 나이도프 · 7. Bd2"]
+[Site "Metal Puzzle"]
+[Date "2026.12.22"]
+[Round "1"]
+[White "White"]
+[Black "Black"]
+[Result "*"]
+[ECO "B90"]
+[Opening "Sicilian Defense: Najdorf Variation, Lipnitsky Attack"]
+[MPId "o-B90-c1d2-1"]
+[StartPly "12"]
+[Annotator "Metal Puzzle / Stockfish 19"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Bc4 e6 7. Bd2
+{ d2의 비숍이 c3의 나이트를 새로 지킵니다. 최대 표본의 최다 선택은 Bb3(42.1%)입니다. 제안 수 고정 · 2,000만 노드 이상 } ( 7. a4
+{ 자유 탐색 변형 } 7... Be7 8. O-O O-O 9. Be3 Nc6 10. Qe2 Bd7 11. h3 Rc8 ) ( 7. Bb3
+{ 가장 큰 표본의 최다 선택 · 중계 대회 · 2020.01–2026.08 } 7... b5 8. Be3 Be7 9. a3 O-O 10. Qe2 Bb7 11. f3
+Nc6 ) 7... Be7 { Be7 뒤에는 Bd3 수를 검토하세요. d3의 비숍이 중앙 e4 칸을 지킵니다. 기물 전개 응수 예시 } ( 7... Qc7
+{ Qc7 뒤에는 Qe2 수를 검토하세요. e2의 퀸이 중앙 e4 칸을 지킵니다. } 8. Qe2 Be7 9. O-O O-O 10. Bd3 Nbd7 11. a4 Ne5
+12. Kh1 Qb6 ) ( 7... Qb6 { Qb6 뒤에는 Nb3 수를 검토하세요. b3의 나이트가 중앙 d4 칸을 지킵니다. } 8. Nb3 Qc7 9. Bd3
+Be7 10. O-O O-O 11. a4 b6 12. f4 Nc6 ) ( 7... Nxe4
+{ Nxe4 뒤에는 Nxe4 수를 검토하세요. c3의 나이트로 e4의 나이트를 잡습니다. } 8. Nxe4 d5 9. Qh5 Be7 10. O-O-O O-O 11. Bf4
+dxc4 12. Nxe6 Bxe6 ) ( 7... b5 { 깊이 30 이상 방어 재검증 추가 방어 탐색 } 8. Bd3 Qb6 ( 8... Be7 9. O-O Bb7
+10. Re1 Nbd7 11. b4 Ne5 12. a4 ) 9. Nf3 Nc6 10. O-O ( 10. Ne2 Be7 11. O-O ) 10... Be7 11. Ne2
+O-O ) ( 7... Nbd7 { 기물 전개 응수 예시 } 8. a3 Qb6 9. Be3 Nc5 10. b4 Ncxe4 11. Nxe6 ) 8. Bd3 ( 8. e5
+{ 주의할 수와 반박 ・ 중앙 진출 } 8... dxe5 9. Nb3 O-O 10. Qe2 Qc7 11. Bd3 ) 8... O-O 9. O-O b5 ( 9... Bd7
+10. a4 Nc6 11. Nxc6 ) 10. Re1 Qb6 11. Nb3 b4 12. Nb1 a5 *
+
+[Event "Metal Puzzle · 포 나이츠 스카치 · 8... Bxc3+"]
+[Site "Metal Puzzle"]
+[Date "2026.12.22"]
+[Round "2"]
+[White "White"]
+[Black "Black"]
+[Result "*"]
+[ECO "C47"]
+[Opening "Four Knights Game: Scotch Variation Accepted"]
+[MPId "o-C47-b4c3-2"]
+[StartPly "15"]
+[Annotator "Metal Puzzle / Stockfish 19"]
+
+1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 4. d4 exd4 5. Nxd4 Bb4 6. Nxc6 bxc6 7. Bd3 d5 8. exd5 Bxc3+
+{ c3에서 나이트를 잡으며 체크를 겁니다. 최대 표본의 최다 선택은 O-O(56.8%)입니다. 제안 수 고정 · 2,000만 노드 이상 } ( 8... O-O
+{ 자유 탐색 변형 가장 큰 표본의 최다 선택 · 중계 대회 · 2020.01–2026.08 } 9. O-O cxd5 10. h3 c6 11. Qf3 ( 11. Bf4
+Re8 12. Qf3 h6 13. Rfe1 ) 11... Bd6 12. Re1 Be6 13. Ne2 ) 9. bxc3
+{ bxc3 뒤에는 O-O 수를 검토하세요. 캐슬링으로 킹을 g8에 옮기고 룩을 중앙 쪽에 배치합니다. 깊이 30 이상 방어 재검증 추가 방어 탐색 기물 교환 응수 예시 }
+( 9. Kf1 { Kf1 뒤에는 Bb4 수를 검토하세요. c3의 비숍을 b4에 배치합니다. } 9... Bb4 10. Qe2+ Be7 11. Bg5 cxd5 12.
+Bxf6 gxf6 13. Qh5 Rb8 14. Rd1 ) ( 9. Bd2
+{ Bd2 뒤에는 Qe7+ 수를 검토하세요. 퀸을 e7까지 옮겨 체크를 겁니다. 기물 전개 응수 예시 } 9... Qe7+ 10. Qe2 Bxd2+ 11. Kxd2
+cxd5 12. Rhe1 Qxe2+ 13. Rxe2+ Kd8 14. f3 ) 9... O-O ( 9... Qxd5 { 주의할 수와 반박 ・ 폰 잡기 } 10. Qe2+
+Be6 11. O-O O-O 12. c4 Qd7 ) 10. O-O cxd5 11. Qf3 ( 11. h3 c5 12. c4 Ba6 13. cxd5 ) 11... Bg4 (
+11... c5 12. h3 ( 12. Be3 Qc7 ) 12... Be6 13. Rd1 Qa5 ) 12. Qf4 Re8 13. Be3 Bh5 14. Rfb1 *
+
+[Event "Metal Puzzle · 네오 그륀펠트 · 8. Be3"]
+[Site "Metal Puzzle"]
+[Date "2026.12.22"]
+[Round "3"]
+[White "White"]
+[Black "Black"]
+[Result "*"]
+[ECO "D79"]
+[Opening "Neo-Grünfeld Defense: Ultra-Delayed Exchange Variation"]
+[MPId "o-D79-c1e3-3"]
+[StartPly "14"]
+[Annotator "Metal Puzzle / Stockfish 19"]
+
+1. d4 Nf6 2. c4 g6 3. Nf3 Bg7 4. g3 O-O 5. Bg2 c6 6. O-O d5 7. cxd5 cxd5 8. Be3
+{ e3의 비숍이 d4의 폰을 새로 지킵니다. 최대 표본의 최다 선택은 Nc3(61.3%)입니다. 제안 수 고정 · 2,000만 노드 이상 } ( 8. Nc3
+{ 자유 탐색 변형 가장 큰 표본의 최다 선택 · 중계 대회 · 2020.01–2026.08 } 8... Ne4 9. Nd2 ( 9. Ne5 Bf5 10. Bf4 Nxc3
+11. bxc3 Nc6 12. Nxc6 bxc6 ) 9... f5 10. Ndxe4 fxe4 11. Be3 Nc6 12. Qd2 Bf5 ) 8... Qb6
+{ Qb6 뒤에는 Qb3 수를 검토하세요. b3의 퀸이 b6의 퀸을 공격합니다. 깊이 30 이상 방어 재검증 추가 방어 탐색 } ( 8... Ne4
+{ Ne4 뒤에는 Ne5 수를 검토하세요. e5의 나이트가 g6의 폰을 공격합니다. 중앙 진출 응수 예시 } 9. Ne5 Bf5 10. Bxe4 dxe4 11. Nc3
+Bxe5 12. dxe5 Qxd1 13. Rfxd1 Nc6 ) ( 8... Nc6
+{ Nc6 뒤에는 Nc3 수를 검토하세요. c3의 나이트가 중앙 e4·d5 칸을 지킵니다. 기물 전개 응수 예시 } 9. Nc3 Ne4 10. Rc1 Be6 11. h4
+Qd7 12. Nxe4 dxe4 13. Ne5 Nxe5 ) 9. Qb3 ( 9. Na3 { 주의할 수와 반박 ・ 기물 전개 } 9... Qxb2 10. Nc2 Bf5
+11. Nce1 Qa3 12. Ne5 ) 9... Qxb3 10. axb3 Nc6 11. Nc3 Bd7 12. Bf4 ( 12. h3 e6 13. Bf4 ) 12...
+h6 ( 12... Rfc8 ) 13. Ne5 e6 *
+
+[Event "Metal Puzzle · 루이 로페즈 베를린 · 9... a6"]
+[Site "Metal Puzzle"]
+[Date "2026.12.22"]
+[Round "4"]
+[White "White"]
+[Black "Black"]
+[Result "*"]
+[ECO "C67"]
+[Opening "Ruy Lopez: Berlin Defense, l'Hermet Variation, Berlin Wall Defense"]
+[MPId "o-C67-a7a6-4"]
+[StartPly "17"]
+[Annotator "Metal Puzzle / Stockfish 19"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 4. O-O Nxe4 5. d4 Nd6 6. Bxc6 dxc6 7. dxe5 Nf5 8. Qxd8+ Kxd8 9.
+Nc3 a6 { a6의 폰이 b5 칸을 통제합니다. 최대 표본의 최다 선택은 Bd7(49.8%)입니다. 제안 수 고정 · 2,000만 노드 이상 } ( 9... Ke8
+{ 자유 탐색 변형 } 10. h3 h5 11. Bg5 Be6 12. Rad1 Be7 13. Rd2 Rd8 14. Rxd8+ ) ( 9... Bd7
+{ 가장 큰 표본의 최다 선택 · Lichess 엘리트 · 2025.05 } 10. h3 Ke8 11. a4 Rd8 12. a5 h5 13. Bg5 Be7 14. Ne4
+) 10. h3 { h3 뒤에는 Ke8 수를 검토하세요. 킹을 d8에서 e8로 옮깁니다. 깊이 30 이상 방어 재검증 추가 방어 탐색 } ( 10. Rd1+
+{ Rd1+ 뒤에는 Ke8 수를 검토하세요. 킹이 e8로 피하면서 체크를 벗어납니다. } 10... Ke8 11. h3 Ne7 12. Be3 h6 13. a3 Ng6
+14. Rd2 Be7 15. Nd4 ) ( 10. Ne2 { Ne2 뒤에는 Be7 수를 검토하세요. f8의 비숍을 e7에 배치합니다. } 10... Be7 11. Re1
+Ke8 12. g4 Nh4 13. Nxh4 Bxh4 14. h3 c5 15. Nf4 ) ( 10. Bg5+
+{ Bg5+ 뒤에는 Ke8 수를 검토하세요. 킹이 e8로 피하면서 체크를 벗어납니다. 체크 응수 예시 } 10... Ke8 11. Rad1 Be6 12. g4 Ne7
+13. h3 Ng6 14. Nd4 h6 15. Bc1 ) ( 10. Ne4 { 중앙 진출 응수 예시 } 10... Ke8 11. h3 Be6 12. Rd1 Bb4 13.
+c3 Be7 ) 10... Ke8 ( 10... Be6 { 주의할 수와 반박 ・ 기물 전개 } 11. g4 Ne7 12. Ng5 Ke8 13. Nxe6 fxe6 ) 11.
+Ne4 Be6 ( 11... Be7 12. Bf4 ( 12. g4 Nh4 13. Nxh4 Bxh4 ) 12... Be6 13. Rad1 a5 14. g4 ) 12. b3
+( 12. g4 Ne7 13. Ng3 c5 14. Nh5 Nc6 ) 12... Be7 13. g4 Nh4 14. Nxh4 Bxh4 15. Bg5 *
+
+[Event "Metal Puzzle · 이탈리안 클래시컬 · 7. Qc2"]
+[Site "Metal Puzzle"]
+[Date "2026.12.22"]
+[Round "5"]
+[White "White"]
+[Black "Black"]
+[Result "*"]
+[ECO "C54"]
+[Opening "Italian Game: Classical Variation, Giuoco Pianissimo"]
+[MPId "o-C54-d1c2-5"]
+[StartPly "12"]
+[Annotator "Metal Puzzle / Stockfish 19"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. O-O Nf6 5. d3 d6 6. c3 a6 7. Qc2
+{ c2의 퀸이 f2의 폰을 새로 지킵니다. 최대 표본의 최다 선택은 a4(59.1%)입니다. 제안 수 고정 · 2,000만 노드 이상 } ( 7. a4
+{ 자유 탐색 변형 가장 큰 표본의 최다 선택 · 중계 대회 · 2020.01–2026.08 } 7... O-O ( 7... h6 8. b4 Ba7 9. Nbd2 O-O
+10. h3 Re8 11. Re1 Be6 ) 8. Re1 Be6 9. Bxe6 fxe6 10. b4 Ba7 11. Nbd2 Nh5 ) 7... b5
+{ b5 뒤에는 Bb3 수를 검토하세요. b3의 비숍이 중앙 d5 칸을 지킵니다. 깊이 30 이상 방어 재검증 추가 방어 탐색 } ( 7... Ba7
+{ Ba7 뒤에는 a4 수를 검토하세요. a4의 폰이 b5 칸을 통제합니다. } 8. a4 Bg4 9. Qd1 Bh5 10. Be3 Bxe3 11. fxe3 d5 12.
+exd5 Nxd5 ) ( 7... Bg4 { Bg4 뒤에는 Qe2 수를 검토하세요. e2의 퀸이 중앙 e4 칸을 지킵니다. 기물 전개 응수 예시 } 8. Qe2 Ba7
+9. a4 O-O 10. h3 Bd7 11. a5 Ne7 12. Be3 Bxe3 ) ( 7... Nxe4
+{ Nxe4 뒤에는 dxe4 수를 검토하세요. d3의 폰으로 e4의 나이트를 잡습니다. } 8. dxe4 O-O 9. Be3 Bxe3 10. fxe3 Nb8 11. Be2
+Nd7 12. c4 c6 ) ( 7... O-O { 캐슬링 응수 예시 } 8. a4 h6 9. b4 Ba7 10. Be3 Bxe3 11. fxe3 ) 8. Bb3 ( 8.
+Bd5 { 주의할 수와 반박 ・ 중앙 진출 } 8... Nxd5 9. exd5 Ne7 10. a4 Bg4 11. d4 ) 8... h6 9. a4 ( 9. Re1 O-O
+10. Nbd2 Bb6 11. Nf1 Na5 12. Ng3 ) 9... Bd7 10. Qd1 ( 10. h3 O-O 11. Qe2 Re8 ) 10... O-O 11. h3
+Bb6 12. Re1 Na5 *
+
+[Event "Metal Puzzle · 킹스 인디언 어택 · 5... Na6"]
+[Site "Metal Puzzle"]
+[Date "2026.12.22"]
+[Round "6"]
+[White "White"]
+[Black "Black"]
+[Result "*"]
+[ECO "A05"]
+[Opening "King's Indian Attack: Symmetrical Defense"]
+[MPId "o-A05-b8a6-6"]
+[StartPly "9"]
+[Annotator "Metal Puzzle / Stockfish 19"]
+
+1. Nf3 Nf6 2. g3 g6 3. b3 Bg7 4. Bb2 O-O 5. Bg2 Na6
+{ a6로 옮긴 나이트가 새로 c5·b4 칸을 통제합니다. 최대 표본의 최다 선택은 d6(47.2%)입니다. 제안 수 고정 · 2,000만 노드 이상 } ( 5... d6
+{ 자유 탐색 변형 가장 큰 표본의 최다 선택 · 중계 대회 · 2020.01–2026.08 } 6. d4 b5 ( 6... a5 7. O-O a4 8. b4 d5 9.
+c4 dxc4 10. Ne5 ) 7. O-O Bb7 8. Qd3 a6 9. c4 Nbd7 10. Nbd2 ) 6. O-O
+{ O-O 뒤에는 b6 수를 검토하세요. b6의 폰이 a5·c5 칸을 통제합니다. 깊이 30 이상 방어 재검증 추가 방어 탐색 캐슬링 응수 예시 } ( 6. c4
+{ c4 뒤에는 b6 수를 검토하세요. b6의 폰이 a5·c5 칸을 통제합니다. } 6... b6 7. d4 Bb7 8. e3 e6 9. O-O c5 10. Qe2 Qe7
+11. Nc3 ) ( 6. d4 { d4 뒤에는 d5 수를 검토하세요. d5의 폰이 c4·e4 칸을 통제합니다. 중앙 진출 응수 예시 } 6... d5 7. Nbd2 c5
+8. O-O b6 9. c4 Bb7 10. Rc1 Rc8 11. dxc5 ) ( 6. Bxf6
+{ Bxf6 뒤에는 Bxf6 수를 검토하세요. f6의 비숍이 a1의 룩을 공격합니다. } 6... Bxf6 7. d4 d5 8. c3 c5 9. O-O Bf5 10. a3
+Rc8 11. b4 ) 6... b6 ( 6... d5 7. c4 e6 8. d4 b6 9. e3 Qe7 ) ( 6... Nd5 { 주의할 수와 반박 ・ 중앙 진출 }
+7. Bxg7 Kxg7 8. e4 Nf6 9. e5 Ne8 ) 7. c4 Bb7 ( 7... e6 8. d3 c5 9. e4 d6 ) 8. d3 ( 8. e3 e6 9.
+Qe2 d5 10. d4 ) 8... c5 9. e4 ( 9. a3 d6 10. Re1 Nc7 ) 9... d6 10. Ne1 Nb8 11. Nc3 *
+
+[Event "Metal Puzzle · 님조 인디언 · 8... Qe7"]
+[Site "Metal Puzzle"]
+[Date "2026.12.22"]
+[Round "7"]
+[White "White"]
+[Black "Black"]
+[Result "*"]
+[ECO "E49"]
+[Opening "Nimzo-Indian Defense: Normal Variation, Botvinnik System"]
+[MPId "o-E49-d8e7-7"]
+[StartPly "15"]
+[Annotator "Metal Puzzle / Stockfish 19"]
+
+1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 O-O 5. Bd3 d5 6. a3 Bxc3+ 7. bxc3 dxc4 8. Bxc4 Qe7
+{ e7의 퀸이 a3의 폰을 공격합니다. 최대 표본의 최다 선택은 c5(99.0%)입니다. 제안 수 고정 · 2,000만 노드 이상 } ( 8... c5
+{ 자유 탐색 변형 가장 큰 표본의 최다 선택 · 중계 대회 · 2020.01–2026.08 } 9. Ne2 ( 9. Nf3 Qc7 10. Be2 cxd4 11. cxd4
+b6 12. O-O Ba6 13. Bxa6 ) 9... Qc7 10. Ba2 b6 11. O-O Ba6 12. Bb2 Nbd7 13. Re1 ) 9. Nf3
+{ Nf3 뒤에는 b6 수를 검토하세요. b6의 폰이 a5·c5 칸을 통제합니다. 깊이 30 이상 방어 재검증 추가 방어 탐색 기물 전개 응수 예시 } ( 9. a4
+{ a4 뒤에는 c5 수를 검토하세요. c5의 폰이 b4·d4 칸을 통제합니다. } 9... c5 10. Nf3 Rd8 11. O-O b6 12. Bb2 Nc6 13.
+Bd3 h6 14. e4 ) ( 9. Qe2 { Qe2 뒤에는 e5 수를 검토하세요. e5의 폰이 d4·f4 칸을 통제합니다. } 9... e5 10. Nf3 e4 11.
+Ne5 Be6 12. a4 c5 13. Ba3 b6 14. O-O ) ( 9. Bxe6
+{ Bxe6 뒤에는 fxe6 수를 검토하세요. f7의 폰으로 e6의 비숍을 잡습니다. } 9... fxe6 10. Nf3 b6 11. O-O Ba6 12. Re1 Ne4
+13. a4 Bb7 14. c4 ) ( 9. Ne2 { 기물 전개 응수 예시 } 9... Rd8 10. O-O c5 11. Ng3 Nc6 12. f4 Na5 ) 9...
+b6 ( 9... Bd7 { 주의할 수와 반박 ・ 기물 전개 } 10. Bd3 Nc6 11. a4 Rfe8 12. Qc2 h6 ) 10. O-O c5 11. Re1 Bb7
+12. a4 ( 12. Bb2 Rd8 13. h3 Qc7 ) 12... Qc7 13. Bd3 Be4 14. Bf1 *

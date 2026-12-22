@@ -1,0 +1,456 @@
+{
+  "chess_version": "1.11.2",
+  "sources": [
+    {
+      "name": "openings/a.tsv",
+      "url": "https://raw.githubusercontent.com/lichess-org/chess-openings/48a8c0e733facfdc9a3723fe882e51ec28014074/a.tsv",
+      "sha256": "3282e4c9155289a29224f9a85fba0decb46efa35c2fa5e39662d2ac48fb0f793"
+    },
+    {
+      "name": "openings/b.tsv",
+      "url": "https://raw.githubusercontent.com/lichess-org/chess-openings/48a8c0e733facfdc9a3723fe882e51ec28014074/b.tsv",
+      "sha256": "2744a3890879bd9dce79093147fe5b6c3a9d9d42a3388af698e67b6829be1c48"
+    },
+    {
+      "name": "openings/c.tsv",
+      "url": "https://raw.githubusercontent.com/lichess-org/chess-openings/48a8c0e733facfdc9a3723fe882e51ec28014074/c.tsv",
+      "sha256": "447bbd4b15d68067b150faf12bf66aa14b18582cf80d736aaa7c0081131806ef"
+    },
+    {
+      "name": "openings/d.tsv",
+      "url": "https://raw.githubusercontent.com/lichess-org/chess-openings/48a8c0e733facfdc9a3723fe882e51ec28014074/d.tsv",
+      "sha256": "1cf4057a8aece94f27bb3f278ad410ee2844831a642364eeceaafa091dbcceda"
+    },
+    {
+      "name": "openings/e.tsv",
+      "url": "https://raw.githubusercontent.com/lichess-org/chess-openings/48a8c0e733facfdc9a3723fe882e51ec28014074/e.tsv",
+      "sha256": "48c6f6645b031a5937c8386839debab0e2e48837251687ba1afb6369677f8546"
+    },
+    {
+      "name": "lichess_db_standard_rated_2013-01.pgn.zst",
+      "url": "https://raw.githubusercontent.com/alberto93927/elo-predictor/bf87c993968c252e2add2d651c742a6728e059e9/lichess_db_standard_rated_2013-01.pgn.zst",
+      "sha256": "aa40b3671fa3cf1072eb182892cd90b0e1e003a4a5943492f64b77e7f3fd1635"
+    },
+    {
+      "name": "opening.csv",
+      "url": "https://raw.githubusercontent.com/kelvindo/lichess_puzzles/fe007dc16c8127b6ef46b13c535fea1ad2baaea9/puzzles/opening.csv",
+      "sha256": "771d219f8fe61fe47b8096a07140f747642b12831c141c476f00dfbce31eb852"
+    },
+    {
+      "name": "middlegame.csv",
+      "url": "https://raw.githubusercontent.com/kelvindo/lichess_puzzles/fe007dc16c8127b6ef46b13c535fea1ad2baaea9/puzzles/middlegame.csv",
+      "sha256": "41fd11ae69463fdc7380fcb432a634fa8e69f3c21972e82ea37bde9dd91dff9c"
+    },
+    {
+      "name": "endgame.csv",
+      "url": "https://raw.githubusercontent.com/kelvindo/lichess_puzzles/fe007dc16c8127b6ef46b13c535fea1ad2baaea9/puzzles/endgame.csv",
+      "sha256": "a5a870ff18af1fefd9ca7ef66c3a4e61801fe302171f087833e05ca3e09bc565"
+    }
+  ],
+  "local_files": [],
+  "engine_release": {
+    "name": "stockfish-linux-x86-64-universal.tar.gz",
+    "url": "https://github.com/official-stockfish/Stockfish/releases/download/sf_19/stockfish-linux-x86-64-universal.tar.gz",
+    "sha256": "9defc0d4e55d49c65a6d042f3e571a39fcea499ade6dbe741b53b8c65e03611f"
+  },
+  "binary_sha256": "0f83d24cc46d2c66c60f16001af5444873bc112b7d028594513426894c12da19",
+  "examples_sha256": "a412fba133261d29195c733bfad27eaff0e5afa5443782ea126e0d24a19d24b3",
+  "openings": {
+    "rows_by_volume": {
+      "A": 823,
+      "B": 781,
+      "C": 1250,
+      "D": 644,
+      "E": 367
+    },
+    "rows": 3865,
+    "eco_codes": 500,
+    "names": 3177,
+    "positions": 7982,
+    "position_moves": 8192,
+    "transposed_positions": 590,
+    "nxe4_known": true
+  },
+  "controls": 4,
+  "engine": {
+    "name": "Stockfish 19",
+    "nnue": "nn-1a298aa575a0.nnue",
+    "options": {
+      "Threads": 1,
+      "Hash": 64,
+      "UCI_ShowWDL": true,
+      "SyzygyProbeLimit": 0,
+      "MultiPV": 1
+    },
+    "examples": {
+      "00sHx": {
+        "fen": "q5nr/1ppknQpp/3p4/1P2p3/4P3/B1PP1b2/B5PP/5K2 w - - 1 18",
+        "solver": "white",
+        "move": "a2e6",
+        "searches": [
+          {
+            "depth": 12,
+            "cp": null,
+            "mate": 2,
+            "wdl": {
+              "wins": 1000,
+              "draws": 0,
+              "losses": 0
+            },
+            "nodes": 44,
+            "pv": [
+              "a2e6",
+              "d7d8",
+              "f7f8"
+            ]
+          }
+        ]
+      },
+      "00sJ9": {
+        "fen": "r3r1k1/p4ppp/2p2n2/1p6/3P1qb1/2NQ2R1/PPB2PP1/R1B3K1 b - - 6 18",
+        "solver": "black",
+        "move": "e8e1",
+        "searches": [
+          {
+            "depth": 12,
+            "cp": 380,
+            "mate": null,
+            "wdl": {
+              "wins": 1000,
+              "draws": 0,
+              "losses": 0
+            },
+            "nodes": 4526,
+            "pv": [
+              "e8e1",
+              "g1h2",
+              "e1c1",
+              "a1c1",
+              "f4h6",
+              "h2g1",
+              "h6c1",
+              "c2d1",
+              "g4d1",
+              "c3d1",
+              "h7h5",
+              "g3e3",
+              "a8d8",
+              "e3e2",
+              "g7g6"
+            ]
+          }
+        ]
+      },
+      "00sJb": {
+        "fen": "Q1b2r1k/p2Rp2p/5bp1/q7/5P2/4B3/PPP3PP/2K2B1R b - - 0 17",
+        "solver": "black",
+        "move": "a5e1",
+        "searches": [
+          {
+            "depth": 5,
+            "cp": -255,
+            "mate": null,
+            "wdl": {
+              "wins": 0,
+              "draws": 0,
+              "losses": 1000
+            },
+            "nodes": 203,
+            "pv": [
+              "a5e1",
+              "d7d1",
+              "e1e3",
+              "c1b1",
+              "e3f4"
+            ]
+          },
+          {
+            "depth": 6,
+            "cp": -19,
+            "mate": null,
+            "wdl": {
+              "wins": 2,
+              "draws": 982,
+              "losses": 16
+            },
+            "nodes": 241,
+            "pv": [
+              "a5e1",
+              "d7d1",
+              "e1e3",
+              "c1b1"
+            ]
+          },
+          {
+            "depth": 7,
+            "cp": 65,
+            "mate": null,
+            "wdl": {
+              "wins": 142,
+              "draws": 858,
+              "losses": 0
+            },
+            "nodes": 276,
+            "pv": [
+              "a5e1",
+              "d7d1",
+              "e1e3",
+              "c1b1"
+            ]
+          },
+          {
+            "depth": 8,
+            "cp": -97,
+            "mate": null,
+            "wdl": {
+              "wins": 0,
+              "draws": 539,
+              "losses": 461
+            },
+            "nodes": 1383,
+            "pv": [
+              "a5e1",
+              "d7d1",
+              "e1e3",
+              "c1b1",
+              "e3b6",
+              "b2b3",
+              "a7a5",
+              "a8d5"
+            ]
+          },
+          {
+            "depth": 9,
+            "cp": -90,
+            "mate": null,
+            "wdl": {
+              "wins": 0,
+              "draws": 624,
+              "losses": 376
+            },
+            "nodes": 1509,
+            "pv": [
+              "a5e1",
+              "d7d1",
+              "e1e3",
+              "c1b1",
+              "f6b2",
+              "b1b2",
+              "e3b6",
+              "b2c1",
+              "b6e3",
+              "c1b1",
+              "e3b6",
+              "b1a1"
+            ]
+          },
+          {
+            "depth": 10,
+            "cp": -61,
+            "mate": null,
+            "wdl": {
+              "wins": 0,
+              "draws": 880,
+              "losses": 120
+            },
+            "nodes": 1679,
+            "pv": [
+              "a5e1",
+              "d7d1",
+              "e1e3",
+              "c1b1",
+              "e3b6",
+              "b2b3",
+              "f6g7",
+              "a8e4"
+            ]
+          },
+          {
+            "depth": 12,
+            "cp": 37,
+            "mate": null,
+            "wdl": {
+              "wins": 39,
+              "draws": 960,
+              "losses": 1
+            },
+            "nodes": 3386,
+            "pv": [
+              "a5e1",
+              "d7d1",
+              "e1e3",
+              "c1b1"
+            ]
+          },
+          {
+            "depth": 22,
+            "cp": 333,
+            "mate": null,
+            "wdl": {
+              "wins": 1000,
+              "draws": 0,
+              "losses": 0
+            },
+            "nodes": 3383965,
+            "pv": [
+              "a5e1",
+              "d7d1",
+              "e1e3",
+              "c1b1",
+              "e3b6",
+              "b2b3",
+              "b6b4",
+              "a8f3",
+              "c8f5",
+              "b1c1",
+              "f5e4",
+              "f3e3",
+              "b4a3",
+              "c1d2",
+              "e4c2",
+              "f1d3",
+              "c2d1",
+              "h1d1",
+              "a3b2",
+              "d2e1",
+              "b2g2",
+              "e3d4"
+            ]
+          }
+        ]
+      },
+      "00sO1": {
+        "fen": "3r4/ppk2pp1/2p1p3/4b3/P3n1P1/8/KPP2PN1/3rBR1R w - - 3 32",
+        "solver": "white",
+        "move": "e1a5",
+        "searches": [
+          {
+            "depth": 12,
+            "cp": 485,
+            "mate": null,
+            "wdl": {
+              "wins": 1000,
+              "draws": 0,
+              "losses": 0
+            },
+            "nodes": 8300,
+            "pv": [
+              "e1a5",
+              "b7b6",
+              "f1d1",
+              "b6a5",
+              "d1d8",
+              "c7d8",
+              "h1e1",
+              "f7f5",
+              "g4f5",
+              "e6f5",
+              "g2h4",
+              "d8e7",
+              "h4f5",
+              "e7f6"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "puzzles": {
+    "count": 10000,
+    "sources": [
+      {
+        "path": "data/opening.csv",
+        "count": 3334,
+        "daily_date_column": false
+      },
+      {
+        "path": "data/middlegame.csv",
+        "count": 3333,
+        "daily_date_column": false
+      },
+      {
+        "path": "data/endgame.csv",
+        "count": 3333,
+        "daily_date_column": false
+      }
+    ],
+    "duplicates": 0,
+    "daily_dates": 0,
+    "solvers": {
+      "black": 4838,
+      "white": 5162
+    },
+    "themes": {
+      "advantage": 3952,
+      "opening": 3334,
+      "short": 6451,
+      "trappedPiece": 287,
+      "hangingPiece": 285,
+      "long": 2880,
+      "middlegame": 3333,
+      "endgame": 3333,
+      "fork": 2061,
+      "crushing": 3943,
+      "deflection": 637,
+      "master": 656,
+      "masterVsMaster": 58,
+      "skewer": 267,
+      "superGM": 8,
+      "sacrifice": 1050,
+      "veryLong": 474,
+      "kingsideAttack": 821,
+      "mate": 2102,
+      "mateIn2": 1303,
+      "attraction": 727,
+      "exposedKing": 335,
+      "interference": 72,
+      "defensiveMove": 252,
+      "doubleCheck": 87,
+      "mateIn3": 531,
+      "rookEndgame": 314,
+      "queensideAttack": 131,
+      "mateIn1": 155,
+      "oneMove": 192,
+      "capturingDefender": 173,
+      "pin": 824,
+      "queenRookEndgame": 35,
+      "clearance": 168,
+      "discoveredAttack": 846,
+      "advancedPawn": 572,
+      "queenEndgame": 56,
+      "quietMove": 119,
+      "promotion": 205,
+      "smotheredMate": 23,
+      "pawnEndgame": 109,
+      "zugzwang": 22,
+      "intermezzo": 232,
+      "knightEndgame": 46,
+      "bishopEndgame": 63,
+      "attackingF2F7": 169,
+      "backRankMate": 87,
+      "mateIn5": 19,
+      "mateIn4": 94,
+      "xRayAttack": 44,
+      "dovetailMate": 8,
+      "arabianMate": 14,
+      "anastasiaMate": 13,
+      "doubleBishopMate": 2,
+      "enPassant": 10,
+      "bodenMate": 3,
+      "hookMate": 11,
+      "underPromotion": 1,
+      "castling": 3
+    }
+  },
+  "games": {
+    "count": 100000,
+    "plies": 6717385,
+    "results": {
+      "1-0": 51195,
+      "0-1": 45504,
+      "1/2-1/2": 3301
+    },
+    "with_evaluation": 397,
+    "excluded": {}
+  }
+}
